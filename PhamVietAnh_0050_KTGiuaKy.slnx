@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="PhamVietAnh_0050_KTGiuaKy/PhamVietAnh_0050_KTGiuaKy.csproj" />
+  <Project Path="QLGD.DAL/QLGD.DAL.csproj" />
+  <Project Path="QLGD.DLL/QLGD.BLL.csproj" />
+  <Project Path="QLGD.GUI/QLGD.GUI.csproj" />
+</Solution>
